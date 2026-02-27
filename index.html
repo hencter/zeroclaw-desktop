@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="/src/styles.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ZeroClaw Desktop</title>
+    <script type="module" src="/src/main.ts" defer></script>
+  </head>
+
+  <body>
+    <div class="app-container">
+      <header class="header">
+        <h1>ZeroClaw</h1>
+        <span class="status" id="connection-status">Connecting...</span>
+      </header>
+      
+      <div class="chat-container" id="chat-container">
+        <div class="messages" id="messages">
+          <div class="message system">
+            <div class="message-content">
+              Welcome to ZeroClaw Desktop. Connecting to localhost:8080...
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <form class="input-container" id="chat-form">
+        <input 
+          type="text" 
+          id="message-input" 
+          placeholder="Type your message..." 
+          autocomplete="off"
+        />
+        <button type="submit" id="send-button">Send</button>
+      </form>
+    </div>
+  </body>
+</html>
